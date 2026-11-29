@@ -14,6 +14,7 @@ export const locales = [
 	{code: 'es', name: 'Castellano'},
 	{code: 'fi', name: 'Suomi'},
 	{code: 'fr', name: 'Français'},
+	{code: 'gl', name: 'Galego'},
 	{code: 'it', name: 'Italiano'},
 	{code: 'ja', name: '日本語'},
 	{code: 'ko', name: '한국어'},
