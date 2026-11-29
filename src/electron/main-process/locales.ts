@@ -7,6 +7,7 @@ import enUs from '../../../public/locales/en-US.json';
 import es from '../../../public/locales/es.json';
 import fi from '../../../public/locales/fi.json';
 import fr from '../../../public/locales/fr.json';
+import gl from '../../../public/locales/gl.json';
 import it from '../../../public/locales/it.json';
 import ja from '../../../public/locales/ja.json';
 import ko from '../../../public/locales/ko.json';
@@ -47,6 +48,7 @@ export async function initLocales() {
 	i18n.addResourceBundle('es', 'translation', es);
 	i18n.addResourceBundle('fi', 'translation', fi);
 	i18n.addResourceBundle('fr', 'translation', fr);
+	i18n.addResourceBundle('gl', 'translation', gl);
 	i18n.addResourceBundle('it', 'translation', it);
 	i18n.addResourceBundle('ja', 'translation', ja);
 	i18n.addResourceBundle('ko', 'translation', ko);
