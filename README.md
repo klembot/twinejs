@@ -23,6 +23,15 @@ Binary packages for Twine are available on the
 and Linux. Community-created builds exist on other platforms, such as the Snap
 Store or Arch User Repository. As always, only install from sources you trust.
 
+The Windows installer supports silent installation with `/S`. To install for
+all users during a silent deployment, add `/ALLUSERS=1`:
+
+```
+Twine-<version>-Windows.exe /S /ALLUSERS=1
+```
+
+Without `/ALLUSERS=1`, a silent installation is installed for the current user.
+
 ### INSTALL
 
 Run `npm install` at the top level of the directory to install all goodies.
