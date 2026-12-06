@@ -1,0 +1,455 @@
+{
+	"colors": {
+		"none": "Sen cor",
+		"red": "Vermello",
+		"orange": "Laranxa",
+		"yellow": "Amarelo",
+		"green": "Verde",
+		"blue": "Azul",
+		"purple": "Morado"
+	},
+	"common": {
+		"add": "Engadir",
+		"appName": "Twine",
+		"back": "Atrás",
+		"build": "Compilar",
+		"cancel": "Cancelar",
+		"close": "Pechar",
+		"collapse": "Contraer",
+		"color": "Cor",
+		"create": "Crear",
+		"custom": "Personalizado",
+		"delete": "Eliminar",
+		"deleteCount": "Eliminar ({{count}})",
+		"deselectAll": "Desmarcar todo",
+		"details": "Detalles",
+		"duplicate": "Duplicar",
+		"edit": "Editar",
+		"editCount": "Editar ({{count}})",
+		"expand": "Expandir",
+		"help": "Axuda",
+		"import": "Importar",
+		"maximize": "Maximizar",
+		"more": "Máis",
+		"new": "Nova",
+		"next": "Seguinte",
+		"ok": "Aceptar",
+		"passage": "Pasaxe",
+		"play": "Xogar",
+		"preferences": "Preferencias",
+		"publishToFile": "Publicar nun ficheiro",
+		"redo": "Refacer",
+		"redoChange": "Refacer {{change}}",
+		"rename": "Mudar o nome",
+		"renamePrompt": "Que novo nome lle queres dar a \"{{name}}\"?",
+		"remove": "Quitar",
+		"selectAll": "Seleccionar todo",
+		"skip": "Omitir",
+		"story": "Historia",
+		"storyFormat": "Formato de historia",
+		"tag": "Etiqueta",
+		"tags": "Etiquetas",
+		"test": "Probar",
+		"twine": "Twine",
+		"undo": "Desfacer",
+		"undoChange": "Desfacer {{change}}",
+		"unmaximize": "Restaurar o tamaño",
+		"view": "Ver"
+	},
+	"components": {
+		"addTagButton": {
+			"alreadyAdded": "Este nome de etiqueta xa se está usando.",
+			"addLabel": "Engadir etiqueta",
+			"invalidName": "Introduce un nome de etiqueta válido.",
+			"newTag": "Nova etiqueta",
+			"tagColorLabel": "Cor da etiqueta",
+			"tagNameLabel": "Nome da etiqueta"
+		},
+		"dialogCard": {
+			"contentsCrashed": "Produciuse un erro neste cadro de diálogo. Proba a pechalo e abrilo de novo."
+		},
+		"fontSelect": {
+			"customScaleDetail": "Introduce só unha porcentaxe, por favor.",
+			"customFamilyDetail": "Introduce só o nome do tipo de letra.",
+			"familyEmpty": "Introduce o nome do tipo de letra.",
+			"font": "Tipo de letra",
+			"fonts": {
+				"monospaced": "Monoespazado",
+				"serif": "Con serifas",
+				"system": "Do sistema"
+			},
+			"fontSize": "Tamaño de letra",
+			"percentage": "{{percent}} %",
+			"percentageIsntNumber": "Introduce un número.",
+			"percentageNotPositive": "Introduce un número maior que 0."
+		},
+		"indentButtons": {
+			"indent": "Aumentar a sangría",
+			"unindent": "Reducir a sangría"
+		},
+		"localStorageQuota": {
+			"measureAgain": "Calcular de novo o espazo dispoñible",
+			"percentAvailable": "{percent} % de espazo dispoñible"
+		},
+		"passageCard": {
+			"placeholderClick": "Fai dobre clic nesta pasaxe para editala.",
+			"placeholderTouch": "Toca esta pasaxe e despois escolle \"Editar\" na lapela \"Pasaxe\" para editala."
+		},
+		"passageFuzzyFinder": {
+			"noResults": "Non hai coincidencias.",
+			"prompt": "Buscar polo nome ou polo texto da pasaxe"
+		},
+		"renamePassageButton": {
+			"emptyName": "Introduce un nome.",
+			"nameAlreadyUsed": "Xa hai outra pasaxe con este nome nesta historia."
+		},
+		"renameStoryButton": {
+			"emptyName": "Introduce un título.",
+			"nameAlreadyUsed": "Xa hai outra historia con este título."
+		},
+		"safariWarningCard": {
+			"archiveAndUseAnotherBrowser": "Por favor, arquiva as túas historias e usa outra plataforma.",
+			"addToHomeScreen": "Engade este sitio á pantalla de inicio para evitar esta limitación.",
+			"howToAddToHomeScreen": "Como o engado á pantalla de inicio?",
+			"learnMore": "Máis información",
+			"message": "O navegador que estás a usar eliminará todas as historias se pasan sete días sen visitar este sitio web."
+		},
+		"storageQuota": {
+			"freeSpace": "{{percent}} % de espazo dispoñible"
+		},
+		"storyCard": {
+			"lastUpdated": "Última edición: {{date}}",
+			"passageCount": "{{count}} pasaxe",
+			"passageCount_plural": "{{count}} pasaxes"
+		},
+		"storyFormatItem": {
+			"author": "por {{author}}",
+			"builtIn": "Integrado",
+			"defaultFormat": "Usado como predeterminado",
+			"license": "Licenza: {{license}}",
+			"loadingFormat": "Cargando este formato de historia...",
+			"loadError": "Non se puido cargar este formato de historia ({{errorMessage}}).",
+			"name": "{{name}} {{version}}",
+			"proofing": "Revisión",
+			"proofingFormat": "Usado para a revisión",
+			"useEditorExtensions": "Usar as extensións do editor",
+			"useFormat": "Usar como formato de historia predeterminado",
+			"useProofingFormat": "Usar como formato de revisión"
+		},
+		"storyFormatSelect": {
+			"loadingCount": "Cargando 1 formato de historia...",
+			"loadingCount_plural": "Cargando {{loadingCount}} formatos de historia..."
+		},
+		"tagCardButton": {
+			"alreadyAdded": "Este nome de etiqueta xa se está usando.",
+			"addLabel": "Engadir etiqueta",
+			"invalidName": "Introduce un nome de etiqueta válido.",
+			"tagNameLabel": "Nome da etiqueta",
+			"tagsWithCount_plural": "Etiquetas ({{count}})"
+		},
+		"tagEditor": {
+			"alreadyExists": "Xa existe unha etiqueta con este nome."
+		}
+	},
+	"dialogs": {
+		"aboutTwine": {
+			"donateToTwine": "Axuda a Twine a medrar cunha doazón",
+			"codeHeader": "Código",
+			"codeRepo": "Visitar o repositorio do código fonte",
+			"license": "Esta aplicación publícase baixo a <a href=\"https://www.gnu.org/licenses/gpl-3.0.html\">licenza GPL v3</a>, pero as obras creadas con ela poden publicarse baixo calquera condición, incluídas as comerciais.",
+			"localizationHeader": "Traducións",
+			"title": "Acerca de Twine {{version}}",
+			"twineDescription": "Twine é unha aplicación de código aberto para contar historias interactivas e non lineais."
+		},
+		"appDonation": {
+			"donate": "Doar para o desenvolvemento de Twine",
+			"onlyOnce": "(Esta mensaxe só se mostrará unha vez. Se no futuro queres doar para o desenvolvemento de Twine, tes unha ligazón para facelo no cadro de diálogo \"Acerca de Twine\".)",
+			"supportMessage": "Se che gusta Twine, podes axudalo a medrar cunha doazón. Twine é un proxecto de código aberto que sempre será de uso gratuíto e, coa túa axuda, poderá seguir medrando.",
+			"noThanks": "Non, grazas",
+			"title": "Apoia o desenvolvemento de Twine"
+		},
+		"appPrefs": {
+			"codeEditorFont": "Tipo de letra do editor de código",
+			"codeEditorFontScale": "Tamaño de letra do editor de código",
+			"dialogWidth": "Anchura do cadro de diálogo",
+			"dialogWidths": {
+				"default": "Predeterminada",
+				"wider": "Máis ancha",
+				"widest": "A máis ancha"
+			},
+			"editorCursorBlinks": "Cursor intermitente nos editores",
+			"fontExplanation": "Cambiar aquí o tipo de letra só afecta o editor de Twine. Non cambia o tipo de letra que usa unha historia cando se xoga.",
+			"language": "Idioma",
+			"passageEditorFont": "Tipo de letra do editor de pasaxes",
+			"passageEditorFontScale": "Tamaño de letra do editor de pasaxes",
+			"passageTagDisplay": "Mostrar as etiquetas das pasaxes como",
+			"passageTagDisplays": {
+				"color": "Cor",
+				"name": "Nome"
+			},
+			"themeLight": "Claro",
+			"themeDark": "Escuro",
+			"themeSystem": "Sistema",
+			"theme": "Tema",
+			"title": "Preferencias",
+			"useEnhancedEditors": "Usar editores mellorados"
+		},
+		"passageEdit": {
+			"editorCrashed": "Produciuse un erro neste editor. Proba a pechalo e editar de novo esta pasaxe.",
+			"passageTextEditorLabel": "Texto da pasaxe",
+			"passageTextPlaceholder": "Escribe aquí o texto da pasaxe. Para enlazar con outra pasaxe, pon o seu nome entre corchetes dobres, [[deste xeito]].",
+			"setAsStart": "Comezar a historia aquí",
+			"size": "Tamaño",
+			"sizeLarge": "Grande",
+			"sizeSmall": "Pequena",
+			"sizeTall": "Alta",
+			"sizeWide": "Ancha"
+		},
+		"passageTags": {
+			"noTags": "Non se engadiron etiquetas ás pasaxes desta historia.",
+			"title": "Etiquetas das pasaxes"
+		},
+		"storyFormats": {
+			"addStoryFormatButton": {
+				"addPreview": "Engadirase {{storyFormatName}} {{storyFormatVersion}}.",
+				"alreadyAdded": "{{storyFormatName}} {{storyFormatVersion}} xa está engadido.",
+				"fetchError": "Non se puido obter o formato de historia deste enderezo ({{errorMessage}}).",
+				"invalidUrl": "Introduce un URL válido.",
+				"prompt": "Para engadir un formato de historia, introduce o seu enderezo a continuación."
+			},
+			"filterButton": {
+				"all": "Todos os formatos de historia",
+				"current": "Formatos de historia actuais",
+				"user": "Formatos de historia engadidos por ti"
+			},
+			"noneVisible": "Ningún formato de historia cumpre os criterios seleccionados.",
+			"title": "Formatos de historia"
+		},
+		"storyImport": {
+			"deselectAll": "Desmarcar todo",
+			"filePrompt": "Para importar historias en Twine, selecciona un arquivo de Twine, unha historia publicada ou un ficheiro en formato Twee.",
+			"importDifferentFile": "Importar outro ficheiro",
+			"importSelected": "Importar os ficheiros seleccionados",
+			"importThisStory": "Importar esta historia",
+			"noStoriesInFile": "Parece que non hai historias de Twine no ficheiro cargado. Por favor, escolle outro ficheiro.",
+			"storiesPrompt": "Escolle que historias queres importar:",
+			"title": "Importar historias",
+			"willReplaceExisting": "Substituirase a historia da biblioteca que ten o mesmo título."
+		},
+		"storyDetails": {
+			"storyFormatExplanation": "Que é un formato de historia?",
+			"snapToGrid": "Axustar á grade",
+			"stats": {
+				"brokenLinks": "Ligazóns rotas",
+				"characters": "Caracteres",
+				"title": "Estatísticas da historia",
+				"ifid": "O IFID desta historia é {{ifid}}.",
+				"ifidExplanation": "Que é un IFID?",
+				"lastUpdate": "Esta historia modificouse por última vez o {{date}}.",
+				"links": "Ligazóns",
+				"passages": "Pasaxes",
+				"words": "Palabras"
+			}
+		},
+		"storyJavaScript": {
+			"editorLabel": "JavaScript da historia",
+			"title": "JavaScript da historia",
+			"explanation": "O JavaScript que introduzas aquí executarase en canto se abra a historia nun navegador web."
+		},
+		"storySearch": {
+			"title": "Buscar e substituír",
+			"error": {
+				"emptyName": "A substitución faría que \"{{name}}\" quedase sen nome.",
+				"invalidRegex": "O texto introducido non é unha expresión regular válida.",
+				"nameConflict": "A substitución faría que \"{{name}}\" tivese o mesmo nome que outra pasaxe."
+			},
+			"find": "Buscar",
+			"includePassageNames": "Incluír os nomes das pasaxes",
+			"matchCase": "Distinguir maiúsculas/minúsculas",
+			"matchCount": "{{count}} pasaxe coincidente",
+			"matchCount_plural": "{{count}} pasaxes coincidentes",
+			"noMatches": "Non hai pasaxes coincidentes",
+			"replaceAll": "Substituír en todas as pasaxes",
+			"replaceWith": "Substituír por",
+			"useRegexes": "Usar expresións regulares"
+		},
+		"storyStylesheet": {
+			"editorLabel": "Folla de estilos da historia",
+			"title": "Folla de estilos da historia",
+			"explanation": "O CSS que introduzas aquí substituirá a aparencia predeterminada da túa historia."
+		},
+		"storyTags": {
+			"noTags": "Aínda non se engadiron etiquetas ás túas historias.",
+			"title": "Etiquetas das historias"
+		}
+	},
+	"electron": {
+		"backupsDirectoryName": "Copias de seguranza",
+		"errors": {
+			"jsonSave": "Produciuse un erro ao gardar un ficheiro de configuración.",
+			"storyFileChangedExternally": {
+				"message": "O ficheiro \"{{fileName}}\" da túa biblioteca de historias modificouse fóra de Twine.",
+				"detail": "Se gardas os cambios, sobrescribirase este ficheiro. Se prefires usar este ficheiro en lugar da versión que hai en Twine, o programa reiniciarase e o teu traballo substituirase polo contido do ficheiro.",
+				"overwriteChoice": "Gardar os cambios en Twine",
+				"relaunchChoice": "Usar o ficheiro e reiniciar"
+			},
+			"storyLibraryFolderAppPref": {
+				"detail": "Twine tentou abrir {{path}}.",
+				"message": "Non se puido abrir o cartafol da biblioteca de historias que configuraches.",
+				"useDefault": "Usar o cartafol predeterminado",
+				"quit": "Saír"
+			},
+			"storyDelete": "Produciuse un erro ao eliminar unha historia.",
+			"storyRename": "Produciuse un erro ao cambiar o título dunha historia.",
+			"storySave": "Produciuse un erro ao gardar unha historia."
+		},
+		"menuBar": {
+			"checkForUpdates": "Buscar actualizacións...",
+			"disableHardwareAcceleration": "Desactivar a aceleración por hardware",
+			"edit": "Editar",
+			"setStoryLibraryFolder": "Escoller o cartafol da biblioteca de historias...",
+			"showDevTools": "Mostrar a consola de depuración",
+			"showStoryLibrary": "Mostrar a biblioteca de historias",
+			"speech": "Fala",
+			"troubleshooting": "Resolución de problemas",
+			"twineHelp": "Axuda de Twine",
+			"view": "Ver"
+		},
+		"relaunchDialog": {
+			"defaultPrompt": "Este cambio terá efecto a próxima vez que se inicie Twine.",
+			"relaunchNow": "Reiniciar agora"
+		},
+		"scratchDirectoryName": "Temporais",
+		"storiesDirectoryName": "Historias",
+		"updateCheck": {
+			"download": "Descargar",
+			"error": "Produciuse un erro ao buscar unha versión nova de Twine.",
+			"updateAvailable": "Hai dispoñible unha versión máis recente de Twine.",
+			"upToDate": "Esta é a versión máis recente de Twine."
+		},
+		"userCss": {
+			"filename": "user.css"
+		}
+	},
+	"routes": {
+		"storyEdit": {
+			"toolbar": {
+				"findAndReplace": "Buscar e substituír",
+				"goTo": "Ir a",
+				"javaScript": "JavaScript",
+				"passageTags": "Etiquetas das pasaxes",
+				"snapToGrid": "Axustar á grade",
+				"startStoryHere": "Comezar a historia aquí",
+				"stylesheet": "Folla de estilos",
+				"testFromHere": "Probar desde aquí"
+			},
+			"topBar": {
+				"editJavaScript": "Editar o JavaScript da historia",
+				"editStylesheet": "Editar a folla de estilos da historia",
+				"findAndReplace": "Buscar e substituír",
+				"passageTags": "Editar as etiquetas das pasaxes",
+				"proofStory": "Ver a copia de revisión",
+				"publishToFile": "Publicar nun ficheiro",
+				"selectAllPassages": "Seleccionar todas as pasaxes"
+			},
+			"zoomButtons": {
+				"legend": "Zoom",
+				"storyStructure": "Mostrar só a estrutura da historia",
+				"passageNames": "Mostrar só os nomes das pasaxes",
+				"passageNamesAndExcerpts": "Mostrar os nomes e extractos das pasaxes"
+			}
+		},
+		"storyList": {
+			"library": "Biblioteca",
+			"noStories": "Polo de agora non hai ningunha historia gardada en Twine. Para comezar, podes crear unha historia nova ou importar unha xa existente desde un ficheiro.",
+			"taggedTitleCount": "{{count}} historia etiquetada",
+			"taggedTitleCount_0": "Ningunha historia etiquetada",
+			"taggedTitleCount_plural": "{{count}} historias etiquetadas",
+			"titleCount": "{{count}} historia",
+			"titleCount_0": "Ningunha historia",
+			"titleCount_plural": "{{count}} historias",
+			"titleGeneric": "Historias",
+			"toolbar": {
+				"archive": "Arquivar",
+				"createStoryButton": {
+					"prompt": "Que título lle queres poñer á historia? Podes cambialo máis tarde.",
+					"emptyName": "Introduce un título.",
+					"nameConflict": "Xa hai outra historia con este título."
+				},
+				"deleteStoryButton": {
+					"warning": {
+						"electron": "Seguro que queres eliminar \"{{storyName}}\"? Moverase á papeleira.",
+						"web": "Seguro que queres eliminar \"{{storyName}}\"? Eliminarase para sempre. Esta acción non se pode desfacer."
+					}
+				},
+				"showAllStories": "Mostrar todas as historias",
+				"showTags": "Mostrar etiquetas",
+				"sort": "Ordenar por",
+				"sortByDate": "Última modificación",
+				"sortByName": "Título",
+				"storyTags": "Etiquetas das historias"
+			}
+		},
+		"welcome": {
+			"autosave": "<p>Agora hai un cartafol chamado Twine no teu cartafol de Documentos. Dentro hai un cartafol co nome Historias, onde se gardará todo o teu traballo. Twine garda mentres traballas, así que non tes que preocuparte de gardar. Sempre podes abrir o cartafol onde se gardan as túas historias coa opción <strong>Mostrar a biblioteca de historias</strong> do menú <strong>Twine</strong>.</p><p>Como Twine está sempre a gardar o teu traballo, os ficheiros da túa biblioteca de historias quedan bloqueados para a edición mentres Twine está aberto.</p><p>Se queres abrir un ficheiro de historia de Twine que recibiches doutra persoa, podes importalo na túa biblioteca co botón <strong>Importar</strong> da lista de historias.</p>",
+			"autosaveTitle": "O teu traballo gárdase automaticamente.",
+			"browserStorage": "<p>Iso significa que non precisas crear unha conta para usar Twine 2 e que todo o que crees non se garda nun servidor alleo, senón que queda no teu navegador.</p><p>Iso si, cómpre ter presentes dúas cousas <strong>moi importantes</strong>. Como o teu traballo só se garda no navegador, se borras os datos gardados nel, perderás o teu traballo. E iso non é boa cousa! Lembra usar a miúdo o botón <strong>Arquivar</strong>. Tamén podes publicar historias concretas en ficheiros co menú de cada historia na lista de historias. Tanto os arquivos como os ficheiros de historia poden volver importarse en Twine sempre que queiras.</p><p>En segundo lugar, <strong>calquera persoa que poida usar este navegador pode ver e modificar o teu traballo.</strong> Así que, se tes un irmán pequeno osmón, considera crear un perfil só para ti.</p>",
+			"browserStorageTitle": "O teu traballo só se garda no navegador",
+			"done": "<p>Grazas por ler ata aquí. Pásao ben con Twine!</p>",
+			"doneTitle": "Iso é todo!",
+			"gotoStoryList": "Ir á lista de historias",
+			"greeting": "<p>Twine é unha ferramenta de código aberto para contar historias interactivas e non lineais. Antes de comezar, convén que saibas algunhas cousas.</p>",
+			"greetingTitle": "Ola!",
+			"tellMeMore": "Quero saber máis",
+			"help": "<p><strong>Se nunca usaches Twine, dámosche a benvida!</strong> O <a href=\"https://twinery.org/cookbook\">Twine Cookbook</a> (\"libro de receitas de Twine\"; en inglés) é un recurso excelente para aprender a usalo e un bo punto de partida.</p>",
+			"helpTitle": "É a túa primeira vez por aquí?"
+		}
+	},
+	"routeActions": {
+		"app": {
+			"aboutApp": "Acerca de Twine",
+			"preferences": "Preferencias",
+			"reportBug": "Informar dun erro",
+			"storyFormats": "Formatos de historia"
+		},
+		"build": {
+			"exportAsTwee": "Exportar como Twee",
+			"play": "Xogar",
+			"proof": "Revisar",
+			"publishToFile": "Publicar nun ficheiro",
+			"test": "Probar"
+		}
+	},
+	"store": {
+		"archiveFilename": "{{timestamp}} Arquivo de Twine.html",
+		"errors": {
+			"cantPersistPrefs": "Produciuse un erro ao gardar as túas preferencias ({{error}}).",
+			"cantPersistStories": "Produciuse un erro ao gardar as túas historias ({{error}}).",
+			"cantPersistStoryFormats": "Produciuse un erro ao gardar os teus formatos de historia ({{error}}).",
+			"electronRemediation": "Reiniciar esta aplicación pode axudar.",
+			"webRemediation": "Recargar esta páxina pode axudar."
+		},
+		"passageDefaults": {
+			"name": "Pasaxe sen nome"
+		},
+		"storyDefaults": {
+			"name": "Historia sen título"
+		},
+		"storyFormatDefaults": {
+			"name": "Formato de historia sen título"
+		}
+	},
+	"undoChange": {
+		"addTag": "a adición da etiqueta",
+		"changeTagColor": "o cambio de cor da etiqueta",
+		"newPassage": "a creación da pasaxe",
+		"deletePassage": "a eliminación da pasaxe",
+		"deletePassages": "a eliminación das pasaxes",
+		"movePassage": "o movemento da pasaxe",
+		"movePassages": "o movemento das pasaxes",
+		"renamePassage": "o cambio de nome da pasaxe",
+		"removeTag": "a retirada da etiqueta da pasaxe",
+		"renameTag": "o cambio de nome da etiqueta",
+		"replaceAllText": "a substitución en todas as pasaxes"
+	}
+}
